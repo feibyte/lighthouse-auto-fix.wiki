@@ -1,7 +1,8 @@
 
 ## Performance 
-id | title | description 
---- | --- | ---
+
+id | title | description
+ --- | --- | ---
 first-contentful-paint  | First Contentful Paint | First Contentful Paint marks the time at which the first text or image is painted. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/first-contentful-paint). 
 first-meaningful-paint  | First Meaningful Paint | First Meaningful Paint measures when the primary content of a page is visible. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/first-meaningful-paint). 
 speed-index  | Speed Index | Speed Index shows how quickly the contents of a page are visibly populated. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/speed-index). 
@@ -43,8 +44,9 @@ screenshot-thumbnails  | Screenshot Thumbnails | This is what the load of your s
 final-screenshot  | Final Screenshot | The last screenshot captured of the pageload. 
 
 ## Accessibility 
-id | title | description 
---- | --- | ---
+
+id | title | description
+ --- | --- | ---
 accesskeys  | `[accesskey]` values are unique | Access keys let users quickly focus a part of the page. For proper navigation, each access key must be unique. [Learn more](https://dequeuniversity.com/rules/axe/3.1/accesskeys?application=lighthouse). 
 aria-allowed-attr  | `[aria-*]` attributes match their roles | Each ARIA `role` supports a specific subset of `aria-*` attributes. Mismatching these invalidates the `aria-*` attributes. [Learn more](https://dequeuniversity.com/rules/axe/3.1/aria-allowed-attr?application=lighthouse). 
 aria-required-attr  | `[role]`s have all required `[aria-*]` attributes | Some ARIA roles have required attributes that describe the state of the element to screen readers. [Learn more](https://dequeuniversity.com/rules/axe/3.1/aria-required-attr?application=lighthouse). 
@@ -94,8 +96,8 @@ use-landmarks  | HTML5 landmark elements are used to improve navigation | Landma
 
 ## Best Practices 
 
-id | title | description 
---- | --- | ---
+id | title | description
+ --- | --- | ---
 appcache-manifest  | Avoids Application Cache | Application Cache is deprecated. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/appcache). 
 is-on-https  | Uses HTTPS | All sites should be protected with HTTPS, even ones that don't handle sensitive data. HTTPS prevents intruders from tampering with or passively listening in on the communications between your app and your users, and is a prerequisite for HTTP/2 and many new web platform APIs. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/https). 
 uses-http2  | Uses HTTP/2 for its own resources | HTTP/2 offers many benefits over HTTP/1.1, including binary headers, multiplexing, and server push. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/http2). 
@@ -114,8 +116,8 @@ image-aspect-ratio  | Displays images with correct aspect ratio | Image display 
 
 ## Progressive Web App 
 
-id | title | description 
---- | --- | ---
+id | title | description
+ --- | --- | ---
 load-fast-enough-for-pwa  | Page load is fast enough on mobile networks | A fast page load over a cellular network ensures a good mobile user experience. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/fast-3g). 
 works-offline  | Current page does not respond with a 200 when offline | If you're building a Progressive Web App, consider using a service worker so that your app can work offline. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/http-200-when-offline). 
 offline-start-url  | start_url does not respond with a 200 when offline | A service worker enables your web app to be reliable in unpredictable network conditions. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/http-200-when-offline). 
@@ -135,8 +137,8 @@ pwa-each-page-has-url  | Each page has a URL | Ensure individual pages are deep 
 
 ## SEO 
 
-id | title | description 
---- | --- | ---
+id | title | description
+ --- | --- | ---
 viewport  | Has a `<meta name="viewport">` tag with `width` or `initial-scale` | Add a viewport meta tag to optimize your app for mobile screens. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/has-viewport-meta-tag). 
 document-title  | Document has a `<title>` element | The title gives screen reader users an overview of the page, and search engine users rely on it heavily to determine if a page is relevant to their search. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/title). 
 meta-description  | Document has a meta description | Meta descriptions may be included in search results to concisely summarize page content. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/description). 
