@@ -15,6 +15,7 @@ metrics | Metrics | Collects all available metrics.
 screenshot-thumbnails | Screenshot Thumbnails | This is what the load of your site looked like. 
 final-screenshot | Final Screenshot | The last screenshot captured of the pageload. 
 
+
 ## Performance 
 
 id | title | description
@@ -32,15 +33,6 @@ uses-rel-preconnect | Preconnect to required origins | Consider adding preconnec
 redirects | Avoid multiple page redirects | Redirects introduce additional delays before the page can be loaded. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/redirects). 
 uses-rel-preload | Preload key requests | Consider using <link rel=preload> to prioritize fetching resources that are currently requested later in page load. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/preload). 
 efficient-animated-content | Use video formats for animated content | Large GIFs are inefficient for delivering animated content. Consider using MPEG4/WebM videos for animations and PNG/WebP for static images instead of GIF to save network bytes. [Learn more](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video/) 
-performance-budget | Performance budget | Keep the quantity and size of network requests under the targets set by the provided performance budget. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/budgets). 
-network-requests | Network Requests | Lists the network requests that were made during page load. 
-network-rtt | Network Round Trip Times | Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more](https://hpbn.co/primer-on-latency-and-bandwidth/). 
-network-server-latency | Server Backend Latencies | Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall). 
-main-thread-tasks | Tasks | Lists the toplevel main thread tasks that executed during page load. 
-diagnostics | Diagnostics | Collection of useful page vitals. 
-metrics | Metrics | Collects all available metrics. 
-screenshot-thumbnails | Screenshot Thumbnails | This is what the load of your site looked like. 
-final-screenshot | Final Screenshot | The last screenshot captured of the pageload. 
 
 ## Accessibility 
 
@@ -152,3 +144,4 @@ font-size | Document uses legible font sizes | Font sizes less than 12px are too
 plugins | Document avoids plugins | Search engines can't index plugin content, and many devices restrict plugins or don't support them. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/plugins). 
 tap-targets | Tap targets are sized appropriately | Interactive elements like buttons and links should be large enough (48x48px), and have enough space around them, to be easy enough to tap without overlapping onto other elements. [Learn more](https://developers.google.com/web/fundamentals/accessibility/accessible-styles#multi-device_responsive_design). 
 structured-data | Structured data is valid | Run the [Structured Data Testing Tool](https://search.google.com/structured-data/testing-tool/) and the [Structured Data Linter](http://linter.structured-data.org/) to validate structured data. [Learn more](https://developers.google.com/search/docs/guides/mark-up-content). 
+
