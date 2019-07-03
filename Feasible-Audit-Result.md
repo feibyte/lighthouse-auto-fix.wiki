@@ -1,10 +1,24 @@
 I removed metrics and diagnostics items.
+And some measure items
+
+id | title | description
+ --- | --- | ---
+estimated-input-latency | Estimated Input Latency | Estimated Input Latency is an estimate of how long your app takes to respond to user input, in milliseconds, during the busiest 5s window of page load. If your latency is higher than 50 ms, users may perceive your app as laggy. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/estimated-input-latency). 
+time-to-first-byte | Server response times are low (TTFB) | Time To First Byte identifies the time at which your server sends a response. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/ttfb). 
+performance-budget | Performance budget | Keep the quantity and size of network requests under the targets set by the provided performance budget. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/budgets).
+network-requests | Network Requests | Lists the network requests that were made during page load. 
+network-rtt | Network Round Trip Times | Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more](https://hpbn.co/primer-on-latency-and-bandwidth/). 
+network-server-latency | Server Backend Latencies | Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall). 
+main-thread-tasks | Tasks | Lists the toplevel main thread tasks that executed during page load. 
+diagnostics | Diagnostics | Collection of useful page vitals. 
+metrics | Metrics | Collects all available metrics. 
+screenshot-thumbnails | Screenshot Thumbnails | This is what the load of your site looked like. 
+final-screenshot | Final Screenshot | The last screenshot captured of the pageload. 
 
 ## Performance 
 
 id | title | description
  --- | --- | ---
-estimated-input-latency | Estimated Input Latency | Estimated Input Latency is an estimate of how long your app takes to respond to user input, in milliseconds, during the busiest 5s window of page load. If your latency is higher than 50 ms, users may perceive your app as laggy. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/estimated-input-latency). 
 render-blocking-resources | Eliminate render-blocking resources | Resources are blocking the first paint of your page. Consider delivering critical JS/CSS inline and deferring all non-critical JS/styles. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/blocking-resources). 
 uses-responsive-images | Properly size images | Serve images that are appropriately-sized to save cellular data and improve load time. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/oversized-images). 
 offscreen-images | Defer offscreen images | Consider lazy-loading offscreen and hidden images after all critical resources have finished loading to lower time to interactive. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/offscreen-images). 
@@ -15,7 +29,6 @@ uses-optimized-images | Efficiently encode images | Optimized images load faster
 uses-webp-images | Serve images in next-gen formats | Image formats like JPEG 2000, JPEG XR, and WebP often provide better compression than PNG or JPEG, which means faster downloads and less data consumption. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/webp). 
 uses-text-compression | Enable text compression | Text-based resources should be served with compression (gzip, deflate or brotli) to minimize total network bytes. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/text-compression). 
 uses-rel-preconnect | Preconnect to required origins | Consider adding preconnect or dns-prefetch resource hints to establish early connections to important third-party origins. [Learn more](https://developers.google.com/web/fundamentals/performance/resource-prioritization#preconnect). 
-time-to-first-byte | Server response times are low (TTFB) | Time To First Byte identifies the time at which your server sends a response. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/ttfb). 
 redirects | Avoid multiple page redirects | Redirects introduce additional delays before the page can be loaded. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/redirects). 
 uses-rel-preload | Preload key requests | Consider using <link rel=preload> to prioritize fetching resources that are currently requested later in page load. [Learn more](https://developers.google.com/web/tools/lighthouse/audits/preload). 
 efficient-animated-content | Use video formats for animated content | Large GIFs are inefficient for delivering animated content. Consider using MPEG4/WebM videos for animations and PNG/WebP for static images instead of GIF to save network bytes. [Learn more](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/replace-animated-gifs-with-video/) 
